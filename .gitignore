@@ -1,0 +1,16 @@
+.env
+node_modules/
+dist/
+backend/bin/
+backend/data/
+*.db
+*.exe
+.DS_Store
+coverage/
+.idea/
+.vscode/
+*.log
+
+# Local machine-specific Compose overrides / kubeconfigs
+docker-compose.override.yml
+deployments/kubeconfig.kind

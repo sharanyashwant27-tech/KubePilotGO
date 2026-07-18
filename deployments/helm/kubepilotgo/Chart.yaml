@@ -1,0 +1,6 @@
+apiVersion: v2
+name: kubepilotgo
+description: KubePilotGO Kubernetes operations console
+type: application
+version: 0.1.0
+appVersion: "0.1.0"
